@@ -63,7 +63,8 @@ public class FastHappyGhastsClient implements ClientModInitializer {
                     Vec3 newVelocity = lookVec.scale(speedMultiplier);
 
                     vehicle.setDeltaMovement(newVelocity);
-                    vehicle.hurtMarked = true;
+                    // 26.3: Entity.hurtMarked was renamed to syncVelocity
+                    vehicle.syncVelocity = true;
 
                     log("[FastHappyGhasts] Applied velocity " + newVelocity + " to happy_ghast.");
                 } else {

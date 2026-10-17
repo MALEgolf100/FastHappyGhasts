@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "fast_happy_ghasts",
-  "version": "1.5",
+  "version": "1.6",
   "name": "Fast Happy Ghasts",
   "description": "This mod makes the happy ghasts go faster when pressing forward!",
   "authors": [
-    "MALEgolf100"
+    "BasilCrafter"
   ],
   "contact": {},
   "license": "",

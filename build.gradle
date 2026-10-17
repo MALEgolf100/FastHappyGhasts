@@ -1,5 +1,5 @@
 plugins {
-    id "net.fabricmc.fabric-loom" version '1.15-SNAPSHOT'
+    id "net.fabricmc.fabric-loom" version '1.17-SNAPSHOT'
     id 'maven-publish'
 }
 
@@ -45,11 +45,11 @@ dependencies {
 
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-    // Cloth Config for Fabric
-    implementation "me.shedaniel.cloth:cloth-config-fabric:26.1.154"
+    // Cloth Config for Fabric (26.3 build)
+    implementation "me.shedaniel.cloth:cloth-config-fabric:26.3.159"
 
-    // ModMenu 18.x is built for MC 26.1
-    implementation "com.terraformersmc:modmenu:18.0.0-alpha.8"
+    // ModMenu 21.x is built for MC 26.3
+    implementation "com.terraformersmc:modmenu:21.0.0"
 }
 
 processResources {
