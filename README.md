@@ -15,3 +15,5 @@ A link to the curseforge page can be found here:
 https://legacy.curseforge.com/minecraft/mc-mods/fast-happy-ghasts
 
 The mod is still in development and more features like cloth config support are planned
+
+As of 11/28/2026 We will no longer accept AI code for any commits for stability and quality assurance reasons
